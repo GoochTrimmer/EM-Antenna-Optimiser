@@ -19,8 +19,9 @@ export const SUBSTRATES: Substrate[] = [
 const SHAPES: { value: AntennaShape; label: string }[] = [
   { value: 'patch',    label: 'Microstrip Patch' },
   { value: 'vivaldi',  label: 'Vivaldi (Tapered Slot)' },
-  { value: 'fractal',  label: 'Fractal Loop' },
+  { value: 'fractal',  label: 'Fractal (Koch/Minkowski/Sierpinski)' },
   { value: 'spiral',   label: 'Archimedean Spiral' },
+  { value: 'qrcode',   label: 'QR Code Meander' },
 ];
 
 interface Props {

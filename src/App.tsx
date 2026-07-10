@@ -4,6 +4,7 @@ import { PatchAntenna } from './components/PatchAntenna';
 import { VivaldiAntenna } from './components/VivaldiAntenna';
 import { FractalAntenna } from './components/FractalAntenna';
 import { SpiralAntenna } from './components/SpiralAntenna';
+import { QRCodeAntenna } from './components/QRCodeAntenna';
 import { ImpedanceMatching } from './components/ImpedanceMatching';
 import type { AntennaShape, Substrate } from './types';
 import './App.css';
@@ -59,6 +60,9 @@ export default function App() {
           )}
           {shape === 'spiral' && (
             <SpiralAntenna freq={freq} bandwidth={bandwidth} />
+          )}
+          {shape === 'qrcode' && (
+            <QRCodeAntenna freq={freq} />
           )}
         </main>
 

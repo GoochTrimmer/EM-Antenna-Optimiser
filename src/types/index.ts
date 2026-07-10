@@ -5,7 +5,7 @@ export interface Substrate {
   h: number; // substrate thickness in mm
 }
 
-export type AntennaShape = 'patch' | 'vivaldi' | 'fractal' | 'spiral';
+export type AntennaShape = 'patch' | 'vivaldi' | 'fractal' | 'spiral' | 'qrcode';
 
 export interface SharedParams {
   freq: number;      // GHz
